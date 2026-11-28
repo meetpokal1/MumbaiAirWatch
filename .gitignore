@@ -1,0 +1,53 @@
+# ==============================================================================
+# Mumbai AirWatch — Repository Git Ignore Rules
+# ==============================================================================
+
+# Python Environments & Caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node.js & Frontend Build Outputs
+node_modules/
+frontend/node_modules/
+frontend/dist/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Cloudflare Wrangler Runtime Artifacts
+.wrangler/
+frontend/.wrangler/
+
+# Temporary Browser & Test Artifacts
+test-results/
+playwright-report/
+blob-report/
+*.tmp
+*.log
+
+# Raw source downloads & local database files
+/data/
+
+# Environment & Credentials (Defense-in-depth)
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# Operating System & IDE
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*.swo
